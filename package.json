@@ -1,0 +1,14 @@
+{
+  "name": "gdg-ui",
+  "version": "1.0.0",
+  "description": "Premium React UI library for GDG sessions.",
+  "main": "index.js",
+  "files": [
+    "src",
+    "index.js"
+  ],
+  "peerDependencies": {
+    "react": ">=16",
+    "react-dom": ">=16"
+  }
+}
